@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TeamUp Bulgaria – Тиймбилдинг</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TeamUp Bulgaria</h1>
+  <p>Професионални тиймбилдинг събития за вашия екип</p>
+</header>
+
+<nav>
+  <a href="#packages">Пакети</a>
+  <a href="#booking">Резервация</a>
+  <a href="#locations">Локации</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Контакти</a>
+</nav>
+
+<section id="packages">
+  <h2>Нашите тиймбилдинг пакети</h2>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Планина">
+    <h3>🏔 Планинско приключение</h3>
+    <p>Игри за доверие, ориентиране и лагерен огън</p>
+    <p><strong>Цена:</strong> 120 лв / човек</p>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Море">
+    <h3>🏖 Морски тиймбилдинг</h3>
+    <p>Плажни игри, състезания и релакс</p>
+    <p><strong>Цена:</strong> 150 лв / човек</p>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1556741533-f6acd647d2fb" alt="Офис">
+    <h3>🏢 Офис тиймбилдинг</h3>
+    <p>Подходящ за малки екипи и кратки събития</p>
+    <p><strong>Цена:</strong> 80 лв / човек</p>
+  </div>
+</section>
+
+<section id="booking">
+  <h2>Резервирай тиймбилдинг</h2>
+  <form id="bookingForm">
+    <input type="text" placeholder="Име на фирма" required>
+    <input type="email" placeholder="Имейл" required>
+    <input type="number" id="people" placeholder="Брой участници" min="5" required>
+    <select id="package">
+      <option value="120">Планинско приключение</option>
+      <option value="150">Морски тиймбилдинг</option>
+      <option value="80">Офис тиймбилдинг</option>
+    </select>
+    <input type="date" required>
+    <button type="button" onclick="calculatePrice()">Изчисли цена</button>
+    <p id="totalPrice"></p>
+    <button type="submit">Изпрати резервация</button>
+  </form>
+</section>
+
+<section id="locations">
+  <h2>Локации</h2>
+  <ul>
+    <li>Рила и Пирин</li>
+    <li>Слънчев бряг и Созопол</li>
+    <li>София, Пловдив, Варна</li>
+  </ul>
+</section>
+
+<section id="faq">
+  <h2>Често задавани въпроси</h2>
+  <p><strong>Минимален брой участници?</strong> – 5 души</p>
+  <p><strong>Включено ли е хранене?</strong> – Да, при външни събития</p>
+</section>
+
+<footer id="contact">
+  <h3>Контакти</h3>
+  <p>📧 info@teamup.bg</p>
+  <p>📞 0888 123 456</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
